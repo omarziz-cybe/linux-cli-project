@@ -1,0 +1,22 @@
+txt files:
+./test_main/docs/note.txt
+./test_main/docs/renamed.txt
+./test_main/logs/note_copy.txt
+./perm_test/secret.txt
+./out.txt
+./sys_report.txt
+./restore_test/test_main/docs/note.txt
+7
+errors:
+2025-11-19 14:22 ERROR user=sara action=db_connect
+2026-01-10 08:40 ERROR user=sara action=db_connect
+2026-03-07 16:12 ERROR user=ali action=auth_fail
+2026-04-18 21:50 ERROR user=ali action=auth_fail
+      2 ali
+      2 sara
+2025-11-14 09:15 INFO user=ahmed action=login
+2025-11-19 14:22 ERROR user=sara action=db_connect
+2025-12-02 18:05 WARNING user=omar action=disk_full
+2026-03-07 16:12 ERROR user=ali action=auth_fail
+2026-04-18 21:50 ERROR user=ali action=auth_fail
+7 data.log
