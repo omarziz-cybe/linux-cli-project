@@ -1,1 +1,1 @@
-Change from main branch
+Resolved: combined main and conflict-branch
