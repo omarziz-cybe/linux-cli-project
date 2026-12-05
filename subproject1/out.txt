@@ -6,17 +6,26 @@ txt files:
 ./out.txt
 ./sys_report.txt
 ./restore_test/test_main/docs/note.txt
+txt files count:
 7
 errors:
 2025-11-19 14:22 ERROR user=sara action=db_connect
 2026-01-10 08:40 ERROR user=sara action=db_connect
 2026-03-07 16:12 ERROR user=ali action=auth_fail
 2026-04-18 21:50 ERROR user=ali action=auth_fail
-      2 ali
-      2 sara
+matching error lines count:
+4
+sorted unique errors:
+      1 2025-11-19 14:22 ERROR user=sara action=db_connect
+      1 2026-01-10 08:40 ERROR user=sara action=db_connect
+      1 2026-03-07 16:12 ERROR user=ali action=auth_fail
+      1 2026-04-18 21:50 ERROR user=ali action=auth_fail
+first 3 lines:
 2025-11-14 09:15 INFO user=ahmed action=login
 2025-11-19 14:22 ERROR user=sara action=db_connect
 2025-12-02 18:05 WARNING user=omar action=disk_full
+last 2 lines:
 2026-03-07 16:12 ERROR user=ali action=auth_fail
 2026-04-18 21:50 ERROR user=ali action=auth_fail
+total lines:
 7 data.log
