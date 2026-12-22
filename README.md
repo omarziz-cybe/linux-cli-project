@@ -12,7 +12,7 @@ Defensive Bash Scripting, Multi-Language Terminal Execution, and Git/GitHub Coll
 | **Course** | Operating Systems (`CSE233`) |
 | **Team Members & IDs** | **Omar Elsayed** (`224101541` — [omarziz-cybe](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fomarziz-cybe))<br>**Sara Mohamed** (`224101527` — [123456789hbysjdictjz-lab](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2F123456789hbysjdictjz-lab)) |
 | **Environment** | Ubuntu Linux (VMware Virtual Machine) |
-| **Submission Date** | December 16, 2026 |
+| **Submission Date** | December 15, 2026 |
 | **GitHub Repository** | [`https://github.com/omarziz-cybe/linux-cli-project.git`](https://github.com/omarziz-cybe/linux-cli-project.git) |
 
 > **Scope & Safety Note:**  
@@ -140,8 +140,8 @@ Initialized the `main` branch (`git init -b main`), configured `user.name` and `
 
 ```bash
 git init -b main
-git config --global user.name "Your Name"
-git config --global user.email "your.email@example.com"
+git config --global user.name "Omar"
+git config --global user.email "omarzizo0234@gmail.com"
 git status
 git diff
 git add .
